@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-12-05 17:47 UTC",
+  "updated_at": "2026-12-05 23:52 UTC",
   "usa": {
-    "best": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@104.243.44.241:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us2.findreplayfoals.com&sid=8718c58d3d51db59#США",
+    "best": "vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@104.243.44.241:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us2.freehiliters.com&sid=8718c58d3d51db59#США",
     "top10": [
-      {
-        "key": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@104.243.44.241:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us2.findreplayfoals.com&sid=8718c58d3d51db59#США",
-        "host": "104.243.44.241",
-        "port": 443,
-        "latency_ms": 37.7
-      },
       {
         "key": "vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@104.243.44.241:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us2.freehiliters.com&sid=8718c58d3d51db59#США",
         "host": "104.243.44.241",
         "port": 443,
-        "latency_ms": 38.1
+        "latency_ms": 39.1
+      },
+      {
+        "key": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@104.243.44.241:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=us2.findreplayfoals.com&sid=8718c58d3d51db59#США",
+        "host": "104.243.44.241",
+        "port": 443,
+        "latency_ms": 39.3
       },
       {
         "key": "vless://b98d4c6e-6770-4a31-8256-a4750cdea0e7@t15.qifei.app:443?security=reality&encryption=none&pbk=0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#США",
         "host": "t15.qifei.app",
         "port": 443,
-        "latency_ms": 60.4
+        "latency_ms": 42.5
       },
       {
         "key": "vless://998f72fe-5039-44e4-84c2-26d84f73421e@138.124.118.130:443?security=reality&encryption=none&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=firefox&type=xhttp&sni=newyork.gosgenarchive.com#США",
         "host": "138.124.118.130",
         "port": 443,
-        "latency_ms": 99.1
+        "latency_ms": 125.1
       },
       {
         "key": "vless://7fc953d6-ae75-46fb-a970-10b57d513487@45.139.27.63:443?mode=auto&path=%2Fapi%2Fv2%2F&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=emerge-01.uiu.fyi#США",
         "host": "45.139.27.63",
         "port": 443,
-        "latency_ms": 130.4
+        "latency_ms": 143.3
       },
       {
         "key": "vless://88281d02-b387-4fe3-918e-26ed331e6d08@81.17.154.97:443?mode=auto&path=%2Fccxf5snr06b8xxb6&security=tls&alpn=h2&encryption=none&insecure=0&host=is-tw-relay.cdn.cachefleet.com&fp=firefox&type=xhttp&allowInsecure=0&sni=is-tw-relay.cdn.cachefleet.com#США",
         "host": "81.17.154.97",
         "port": 443,
-        "latency_ms": 131.1
+        "latency_ms": 149.6
       }
     ],
     "total_working": 6,
@@ -50,31 +50,31 @@
     "total": 5
   },
   "poland": {
-    "best": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@177.202.96.14:1443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl3.magazinnarubeva.ru&sid=8718c58d3d51db59#Польша",
+    "best": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@177.202.96.106:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl3.wolffast.net&sid=8718c58d3d51db59#Польша",
     "top10": [
+      {
+        "key": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@177.202.96.106:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl3.wolffast.net&sid=8718c58d3d51db59#Польша",
+        "host": "177.202.96.106",
+        "port": 443,
+        "latency_ms": 141.1
+      },
       {
         "key": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@177.202.96.14:1443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl3.magazinnarubeva.ru&sid=8718c58d3d51db59#Польша",
         "host": "177.202.96.14",
         "port": 1443,
-        "latency_ms": 121.3
-      },
-      {
-        "key": "vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@177.202.96.14:1443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl2.greenzone12.com&sid=8718c58d3d51db59#Польша",
-        "host": "177.202.96.14",
-        "port": 1443,
-        "latency_ms": 121.7
+        "latency_ms": 147.4
       },
       {
         "key": "vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@177.202.96.106:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl1.spidermanshopping.com&sid=8718c58d3d51db59#Польша",
         "host": "177.202.96.106",
         "port": 443,
-        "latency_ms": 121.7
+        "latency_ms": 148.7
       },
       {
-        "key": "vless://8007dda2-aed2-4514-8299-6e3edbdb015b@177.202.96.106:443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl3.wolffast.net&sid=8718c58d3d51db59#Польша",
-        "host": "177.202.96.106",
-        "port": 443,
-        "latency_ms": 122.0
+        "key": "vless://b24ad12f-f6ce-4f0b-a264-d58a76104026@177.202.96.14:1443?security=reality&encryption=none&pbk=jIq_COD-tIXTvgDn-TslFGtB_a8HVgUOOIlUByv8fkg&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=pl2.greenzone12.com&sid=8718c58d3d51db59#Польша",
+        "host": "177.202.96.14",
+        "port": 1443,
+        "latency_ms": 150.7
       }
     ],
     "total_working": 4,
