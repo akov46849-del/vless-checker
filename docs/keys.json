@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 13:02 UTC",
+  "updated_at": "2026-12-30 20:23 UTC",
   "usa": {
     "best": "vless://b98d4c6e-6770-4a31-8256-a4750cdea0e7@t15.qifei.app:443?security=reality&encryption=none&pbk=0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#США",
     "top10": [
@@ -7,19 +7,19 @@
         "key": "vless://b98d4c6e-6770-4a31-8256-a4750cdea0e7@t15.qifei.app:443?security=reality&encryption=none&pbk=0i_xAxYgSNx5NMpK2lOaWGS-CvAiD_LneYPO0MF0owo&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.amazon.com#США",
         "host": "t15.qifei.app",
         "port": 443,
-        "latency_ms": 31.1
+        "latency_ms": 32.4
       },
       {
         "key": "vless://998f72fe-5039-44e4-84c2-26d84f73421e@2.56.122.3:443?security=reality&encryption=none&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=safari&type=xhttp&sni=chicago.gosgenarchive.com#США",
         "host": "2.56.122.3",
         "port": 443,
-        "latency_ms": 65.9
+        "latency_ms": 63.7
       },
       {
         "key": "vless://998f72fe-5039-44e4-84c2-26d84f73421e@138.124.118.130:443?security=reality&encryption=none&pbk=4ltYIatUJFFjrW8ZBDGLJaun0BnYIgxn-jmpmTEDGyc&fp=firefox&type=xhttp&sni=newyork.gosgenarchive.com#США",
         "host": "138.124.118.130",
         "port": 443,
-        "latency_ms": 173.4
+        "latency_ms": 179.4
       }
     ],
     "total_working": 3,
